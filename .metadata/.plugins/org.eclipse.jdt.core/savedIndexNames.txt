@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/home/shreya/Documents/Ticket_Price_Calculator_App/.metadata/.plugins/org.eclipse.jdt.core
+3043329993.index
+1865797976.index
+900586112.index
